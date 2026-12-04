@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#18181b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="720" rx="16" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+  <text x="600" y="80" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="white" text-anchor="middle">Prompt Library — 50+ Prompts</text>
+  <text x="600" y="120" font-family="system-ui, sans-serif" font-size="16" fill="#71717a" text-anchor="middle">8 Categories • Variables • Examples • Model-Agnostic</text>
+  <g transform="translate(80, 180)">
+    <rect x="0" y="0" width="520" height="560" rx="12" fill="#0a0a0f" stroke="#27272a" stroke-width="1"/>
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="white">Categories</text>
+    <g font-family="system-ui, sans-serif" font-size="14" fill="#71717a">
+      <text x="20" y="90">✍️ Content Creation (5)</text>
+      <text x="20" y="130">💼 Business & Strategy (4)</text>
+      <text x="20" y="170">💻 Coding & Development (4)</text>
+      <text x="20" y="210">📚 Learning & Research (3)</text>
+      <text x="20" y="250">⚡ Productivity (3)</text>
+      <text x="20" y="290">📢 Marketing & Copy (3)</text>
+      <text x="20" y="330">🎨 Creative & Design (3)</text>
+      <text x="20" y="370">🔍 Analysis (3)</text>
+    </g>
+    <rect x="20" y="420" width="480" height="120" rx="8" fill="#18181b" stroke="#22d3ee" stroke-width="1"/>
+    <text x="40" y="460" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#22d3ee">Example: Viral LinkedIn Post</text>
+    <text x="40" y="500" font-family="system-ui, sans-serif" font-size="12" fill="#71717a">Hook → Value → Story → CTA framework with variables</text>
+    <text x="40" y="520" font-family="system-ui, sans-serif" font-size="12" fill="#a855f7">{{topic}}, {{audience}}, {{personal_story}}</text>
+  </g>
+  <g transform="translate(640, 180)">
+    <rect x="0" y="0" width="520" height="560" rx="12" fill="#0a0a0f" stroke="#27272a" stroke-width="1"/>
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="white">Prompt Structure</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#71717a">Every prompt includes:</text>
+    <g font-family="system-ui, sans-serif" font-size="14" fill="#71717a">
+      <text x="20" y="120">✓ Role (expert lens)</text>
+      <text x="20" y="110">✓ Context (background)</text>
+      <text x="20" y="140">✓ Task (clear instruction)</text>
+      <text x="20" y="170">✓ Constraints (boundaries)</text>
+      <text x="20" y="200">✓ Examples (few-shot)</text>
+      <text x="20" y="230">✓ Output Format (exact)</text>
+    </g>
+    <rect x="20" y="270" width="480" height="250" rx="8" fill="#0a0a0f" stroke="#27272a" stroke-width="1"/>
+    <text x="40" y="310" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#a855f7">Variables Example</text>
+    <text x="40" y="350" font-family="monospace" font-size="12" fill="#22d3ee">{{topic}}</text>
+    <text x="40" y="380" font-family="monospace" font-size="12" fill="#22d3ee">{{audience}}</text>
+    <text x="40" y="410" font-family="monospace" font-size="12" fill="#22d3ee">{{personal_story}}</text>
+    <text x="40" y="440" font-family="monospace" font-size="12" fill="#22d3ee">{{keyword}}</text>
+    <text x="40" y="470" font-family="monospace" font-size="12" fill="#22d3ee">{{style}}</text>
+    <text x="40" y="500" font-family="monospace" font-size="12" fill="#71717a">...and more per prompt</text>
+  </g>
+</svg>
