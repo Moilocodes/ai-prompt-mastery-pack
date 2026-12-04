@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f"/>
+      <stop offset="100%" style="stop-color:#18181b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="720" rx="16" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+  <text x="600" y="80" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="white" text-anchor="middle">Notion Template — Prompt Library System</text>
+  <text x="600" y="120" font-family="system-ui, sans-serif" font-size="16" fill="#71717a" text-anchor="middle">3 Databases • 8 Views • Templates • Automations Ready</text>
+  <g transform="translate(80, 180)">
+    <rect x="0" y="0" width="520" height="560" rx="12" fill="#0a0a0f" stroke="#27272a" stroke-width="1"/>
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="white">📊 Prompts Database</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#71717a">16 Properties • 4 Views • Templates</text>
+    <g font-family="system-ui, sans-serif" font-size="13" fill="#71717a">
+      <text x="20" y="120">Properties:</text>
+      <text x="40" y="150">• Name (Title)</text>
+      <text x="40" y="175">• Category (Select: 8)</text>
+      <text x="40" y="200">• Subcategory (Select)</text>
+      <text x="40" y="225">• Difficulty (Select: 3)</text>
+      <text x="40" y="250">• Model Compatibility (Multi-select: 5)</text>
+      <text x="40" y="275">• Tags (Multi-select)</text>
+      <text x="40" y="300">• Status (Select: 4)</text>
+      <text x="40" y="325">• Variables (Text)</text>
+      <text x="40" y="350">• Prompt Body (Long Text)</text>
+      <text x="40" y="375">• Example Output (Long Text)</text>
+      <text x="40" y="400">• Rating (Number 1-5)</text>
+      <text x="40" y="425">• Times Used (Number)</text>
+    </g>
+    <rect x="20" y="460" width="480" height="80" rx="8" fill="#18181b" stroke="#a855f7" stroke-width="1"/>
+    <text x="40" y="505" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#a855f7">Views: Table, Board, List, Gallery</text>
+    <text x="40" y="525" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">Group by Category • Sort by Rating • Filter by Status</text>
+  </g>
+  <g transform="translate(640, 180)">
+    <rect x="0" y="0" width="520" height="560" rx="12" fill="#0a0a0f" stroke="#27272a" stroke-width="1"/>
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="white">🔗 Prompt Chains & Categories</text>
+    <text x="20" y="80" font-family="system-ui, sans-serif" font-size="14" fill="#71717a">Multi-step workflows & organization</text>
+    <g font-family="system-ui, sans-serif" font-size="13" fill="#71717a">
+      <text x="20" y="120">Prompt Chains DB:</text>
+      <text x="40" y="150">• Input/Output Templates</text>
+      <text x="40" y="175">• Step-by-step relations</text>
+      <text x="40" y="200">• Test cases tracking</text>
+      <text x="20" y="250">Categories DB:</text>
+      <text x="40" y="280">• Icon, Color, Order</text>
+      <text x="40" y="305">• Custom sorting</text>
+    </g>
+    <rect x="20" y="360" width="480" height="220" rx="8" fill="#18181b" stroke="#22d3ee" stroke-width="1"/>
+    <text x="40" y="400" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#22d3ee">📋 Ready-to-Use Templates</text>
+    <text x="40" y="435" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">New Prompt Template (all 16 fields)</text>
+    <text x="40" y="465" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">New Chain Template (steps, I/O)</text>
+    <text x="40" y="495" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">Quick capture form on Dashboard</text>
+    <text x="40" y="525" font-family="system-ui, sans-serif" font-size="13" fill="#71717a">Automation recipes (Make/n8n)</text>
+  </g>
+</svg>
