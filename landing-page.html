@@ -3,260 +3,579 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AI Prompt Mastery Pack - 50+ Battle-Tested Prompts + Notion Template + Mastery Guide. Get consistent, high-quality AI outputs every time.">
+    <meta name="description" content="AI Prompt Mastery Pack — 50+ Battle-Tested Prompts + Notion Template + Mastery Guide. Get consistent, high-quality AI outputs every time.">
+    <meta name="keywords" content="AI prompts, prompt engineering, ChatGPT prompts, Claude prompts, Gemini prompts, Notion template, prompt library, AI productivity">
+    <meta name="author" content="AI Prompt Mastery Pack">
+    <link rel="canonical" href="https://moilocodes.github.io/ai-prompt-mastery-pack/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://moilocodes.github.io/ai-prompt-mastery-pack/">
+    <meta property="og:title" content="AI Prompt Mastery Pack | 50+ Prompts + Notion Template + Guide">
+    <meta property="og:description" content="Stop guessing. Start prompting like a pro.">
+    <meta property="og:image" content="https://moilocodes.github.io/ai-prompt-mastery-pack/assets/cover.svg">
+    <meta property="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "AI Prompt Mastery Pack",
+      "description": "50+ battle-tested AI prompts across 8 categories + Notion template + 12K-word mastery guide.",
+      "image": "https://moilocodes.github.io/ai-prompt-mastery-pack/assets/cover.svg",
+      "brand": { "@type": "Brand", "name": "AI Prompt Mastery Pack" },
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://moilocodes.github.io/ai-prompt-mastery-pack/"
+      }
+    }
+    </script>
     <title>AI Prompt Mastery Pack | 50+ Prompts + Notion Template + Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
-            --bg: #0a0a0f;
-            --fg: #fafafa;
-            --muted: #71717a;
-            --accent: #22d3ee;
-            --accent-hover: #06b6d4;
-            --card: #18181b;
-            --border: #27272a;
-            --green: #22c55e;
+            --bg-marketing: #08090a;
+            --bg-panel: #0f1011;
+            --bg-surface: #191a1b;
+            --bg-surface-light: #28282c;
+            --text-primary: #f7f8f8;
+            --text-secondary: #d0d6e0;
+            --text-tertiary: #8a8f98;
+            --text-quaternary: #62666d;
+            --brand-indigo: #5e6ad2;
+            --brand-violet: #7170ff;
+            --brand-violet-hover: #828fff;
+            --border-subtle: rgba(255, 255, 255, 0.05);
+            --border-standard: rgba(255, 255, 255, 0.08);
+            --border-primary: #23252a;
+            --radius-comfortable: 6px;
+            --radius-card: 8px;
+            --radius-panel: 12px;
+            --radius-pill: 9999px;
         }
-        @media (prefers-color-scheme: light) {
-            :root {
-                --bg: #fafafa;
-                --fg: #09090b;
-                --muted: #52525b;
-                --accent: #06b6d4;
-                --accent-hover: #0891b2;
-                --card: #ffffff;
-                --border: #e4e4e7;
-            }
-        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { font-feature-settings: "cv01", "ss03"; }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            background: var(--bg);
-            color: var(--fg);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            font-feature-settings: "cv01", "ss03";
+            background: var(--bg-marketing);
+            color: var(--text-primary);
             line-height: 1.6;
             -webkit-font-smoothing: antialiased;
         }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { color: var(--accent-hover); }
-        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
-        
-        /* Hero */
-        header { padding: 80px 0 60px; text-align: center; }
-        .badge {
-            display: inline-block;
-            background: rgba(34, 211, 238, 0.1);
-            color: var(--accent);
-            padding: 6px 16px;
-            border-radius: 9999px;
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 24px;
-            border: 1px solid var(--accent);
+
+        a { color: var(--brand-violet); text-decoration: none; }
+        a:hover { color: var(--brand-violet-hover); }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(8, 9, 10, 0.8);
+            backdrop-filter: blur(8px);
         }
-        h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.1; margin-bottom: 20px; letter-spacing: -0.02em; }
-        h1 span { color: var(--accent); }
-        .subtitle { font-size: clamp(18px, 2.5vw, 22px); color: var(--muted); max-width: 600px; margin: 0 auto 40px; }
-        .cta-group { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
-        .btn {
+
+        nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .nav-logo {
+            font-size: 14px;
+            font-weight: 510;
+            letter-spacing: -0.24px;
+            color: var(--text-primary);
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .nav-links { display: none; gap: 24px; align-items: center; }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 510;
+            color: var(--text-secondary);
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .nav-links a:hover { color: var(--text-primary); }
+
+        .nav-actions { display: flex; align-items: center; gap: 12px; }
+
+        .btn-ghost {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #e2e4e7;
+            padding: 8px 16px;
+            border-radius: var(--radius-comfortable);
+            font-size: 12px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .btn-brand {
+            background: var(--brand-indigo);
+            border: none;
+            color: #ffffff;
+            padding: 8px 16px;
+            border-radius: var(--radius-comfortable);
+            font-size: 12px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-brand:hover { background: var(--brand-violet-hover); }
+
+        header { padding: 96px 0 80px; text-align: center; }
+
+        .badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 16px 32px;
-            border-radius: 10px;
-            font-size: 16px;
-            font-weight: 600;
-            transition: all 0.2s;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--brand-violet);
+            padding: 6px 14px;
+            border-radius: var(--radius-pill);
+            font-size: 12px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            margin-bottom: 32px;
+            letter-spacing: normal;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 510;
+            line-height: 1.00;
+            letter-spacing: -1.056px;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.60;
+            color: var(--text-secondary);
+            max-width: 560px;
+            margin: 0 auto 40px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-large {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: var(--radius-comfortable);
+            font-size: 14px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
             cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-large-brand {
+            background: var(--brand-indigo);
+            color: #ffffff;
             border: none;
         }
-        .btn-primary { background: var(--accent); color: var(--bg); }
-        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(34,211,238,0.3); }
-        .btn-secondary { background: var(--card); color: var(--fg); border: 1px solid var(--border); }
-        .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-        
-        /* Trust Bar */
-        .trust { display: flex; justify-content: center; gap: 40px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; flex-wrap: wrap; }
-        .trust-item { display: flex; align-items: center; gap: 8px; }
-        
-        /* Features */
-        .features { padding: 80px 0; }
-        .section-header { text-align: center; margin-bottom: 56px; }
-        .section-label { color: var(--accent); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
-        .section-title { font-size: clamp(28px, 4vw, 36px); margin-bottom: 12px; }
-        .section-desc { color: var(--muted); font-size: 18px; max-width: 500px; margin: 0 auto; }
-        
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+
+        .btn-large-brand:hover { background: var(--brand-violet-hover); }
+
+        .btn-large-ghost {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #e2e4e7;
+        }
+
+        .btn-large-ghost:hover {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .trust {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 64px;
+            padding-top: 48px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-tertiary);
+            font-size: 13px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            flex-wrap: wrap;
+        }
+
+        .features { padding: 96px 0; }
+
+        .section-header { text-align: center; margin-bottom: 64px; }
+
+        .section-label {
+            color: var(--brand-violet);
+            font-size: 13px;
+            font-weight: 510;
+            text-transform: uppercase;
+            letter-spacing: -0.13px;
+            margin-bottom: 12px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 400;
+            line-height: 1.13;
+            letter-spacing: -0.704px;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .section-desc {
+            color: var(--text-secondary);
+            font-size: 17px;
+            max-width: 500px;
+            margin: 0 auto;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
         .feature-card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-card);
             padding: 32px;
             transition: all 0.2s;
         }
-        .feature-card:hover { border-color: var(--accent); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
-        .feature-icon { width: 48px; height: 48px; background: rgba(34,211,238,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; color: var(--accent); }
-        .feature-card h3 { font-size: 20px; margin-bottom: 12px; }
-        .feature-card p { color: var(--muted); font-size: 15px; line-height: 1.7; }
-        
-        /* What's Included */
-        .included { padding: 80px 0; background: linear-gradient(180deg, transparent, rgba(34,211,238,0.03), transparent); }
-        .included-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+
+        .feature-card:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .feature-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(94, 106, 210, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--brand-indigo);
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: 590;
+            line-height: 1.33;
+            letter-spacing: -0.24px;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.60;
+            letter-spacing: -0.165px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .included {
+            padding: 96px 0;
+            background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.02), transparent);
+        }
+
+        .included-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+
         .included-item {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-card);
             padding: 32px;
             text-align: center;
-            position: relative;
         }
-        .included-item::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--accent), #a855f7);
-            border-radius: 16px 16px 0 0;
+
+        .included-item .count {
+            font-size: 48px;
+            font-weight: 510;
+            color: var(--brand-indigo);
+            line-height: 1;
+            margin-bottom: 8px;
+            font-feature-settings: "cv01", "ss03";
         }
-        .included-item h3 { font-size: 22px; margin-bottom: 8px; }
-        .included-item .count { font-size: 48px; font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 8px; }
-        .included-item p { color: var(--muted); font-size: 15px; }
-        
-        /* Demo Section */
-        .demo { padding: 80px 0; }
-        .demo-card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            overflow: hidden;
+
+        .included-item h3 {
+            font-size: 22px;
+            font-weight: 510;
+            margin-bottom: 8px;
+            font-feature-settings: "cv01", "ss03";
         }
-        .demo-tabs { display: flex; border-bottom: 1px solid var(--border); background: rgba(255,255,255,0.02); }
-        .demo-tab { padding: 16px 24px; cursor: pointer; font-weight: 500; color: var(--muted); border-bottom: 2px solid transparent; transition: all 0.2s; }
-        .demo-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
-        .demo-tab:hover:not(.active) { color: var(--fg); }
-        .demo-content { padding: 32px; display: none; }
-        .demo-content.active { display: block; animation: fadeIn 0.2s; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-        .code-block { background: #0d0d0d; border: 1px solid var(--border); border-radius: 10px; padding: 20px; font-family: 'Monaco', 'Menlo', monospace; font-size: 13px; line-height: 1.6; overflow-x: auto; color: #e4e4e7; }
-        .code-block .comment { color: #71717a; }
-        .code-block .keyword { color: #c084fc; }
-        .code-block .string { color: #4ade80; }
-        .code-block .variable { color: #fde047; }
-        
-        /* Testimonials */
-        .testimonials { padding: 80px 0; }
-        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
-        .testimonial {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 32px;
+
+        .included-item p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            font-feature-settings: "cv01", "ss03";
         }
-        .testimonial-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-        .avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #a855f7); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--bg); }
-        .testimonial-name { font-weight: 600; }
-        .testimonial-role { color: var(--muted); font-size: 14px; }
-        .stars { color: #fbbf24; margin-bottom: 12px; }
-        .testimonial-text { color: var(--fg); line-height: 1.7; }
-        
-        /* Pricing */
-        .pricing { padding: 80px 0; background: linear-gradient(180deg, transparent, rgba(34,211,238,0.03), transparent); }
+
+        .waitlist {
+            padding: 80px 0;
+        }
+
+        .waitlist .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .waitlist-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .waitlist-form .form-group { flex: 1; min-width: 250px; }
+
+        .waitlist-form input[type="email"] {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: var(--radius-comfortable);
+            border: 1px solid var(--border-standard);
+            background: rgba(255, 255, 255, 0.02);
+            color: var(--text-primary);
+            font-size: 16px;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .waitlist-form input[type="email"]:focus {
+            outline: none;
+            border-color: var(--brand-violet);
+        }
+
+        .form-note {
+            margin-top: 12px;
+            font-size: 13px;
+            color: var(--text-tertiary);
+            text-align: center;
+        }
+
+        .pricing { padding: 96px 0; }
+
         .price-card {
             max-width: 400px;
             margin: 0 auto;
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-panel);
             padding: 48px;
             text-align: center;
             position: relative;
         }
+
         .price-card::before {
             content: '';
             position: absolute;
             top: 0; left: 0; right: 0;
             height: 4px;
-            background: linear-gradient(90deg, var(--accent), #a855f7);
-            border-radius: 20px 20px 0 0;
+            background: linear-gradient(90deg, var(--brand-indigo), var(--brand-violet));
+            border-radius: var(--radius-panel) var(--radius-panel) 0 0;
         }
-        .price-label { color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
-        .price-amount { font-size: 64px; font-weight: 700; line-height: 1; margin-bottom: 4px; }
-        .price-period { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
-        .price-features { list-style: none; text-align: left; margin-bottom: 32px; }
-        .price-features li { display: flex; align-items: center; gap: 12px; padding: 12px 0; color: var(--fg); border-bottom: 1px solid var(--border); }
-        .price-features li:last-child { border-bottom: none; }
-        .check { width: 20px; height: 20px; background: var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; flex-shrink: 0; }
-        .guarantee { color: var(--muted); font-size: 14px; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border); }
-        
-        /* FAQ */
-        .faq { padding: 80px 0; }
-        .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 16px; max-width: 800px; margin: 0 auto; }
-        .faq-item {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            overflow: hidden;
+
+        .price-label {
+            color: var(--text-tertiary);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: normal;
+            margin-bottom: 8px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
         }
-        .faq-question {
-            width: 100%;
-            padding: 20px 24px;
-            background: none;
-            border: none;
-            color: var(--fg);
+
+        .price-amount {
+            font-size: 56px;
+            font-weight: 510;
+            line-height: 1;
+            margin-bottom: 4px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .price-period {
+            color: var(--text-tertiary);
             font-size: 16px;
-            font-weight: 500;
+            margin-bottom: 32px;
+        }
+
+        .price-features {
+            list-style: none;
             text-align: left;
-            cursor: pointer;
+            margin-bottom: 32px;
+        }
+
+        .price-features li {
             display: flex;
-            justify-content: space-between;
             align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            color: var(--text-primary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease;
-            padding: 0 24px;
-            color: var(--muted);
-            line-height: 1.7;
+
+        .price-features li:last-child { border-bottom: none; }
+
+        .check {
+            width: 20px;
+            height: 20px;
+            background: var(--brand-indigo);
+            border-radius: var(--radius-comfortable);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 11px;
+            flex-shrink: 0;
         }
-        .faq-item.open .faq-answer { max-height: 200px; padding-bottom: 24px; }
-        .faq-icon { transition: transform 0.2s; flex-shrink: 0; margin-left: 16px; }
-        .faq-item.open .faq-icon { transform: rotate(180deg); }
-        
-        /* Footer CTA */
-        .footer-cta { padding: 80px 0; text-align: center; }
-        .footer-cta h2 { font-size: clamp(28px, 4vw, 36px); margin-bottom: 16px; }
-        .footer-cta p { color: var(--muted); font-size: 18px; max-width: 500px; margin: 0 auto 32px; }
-        
-        /* Footer */
-        footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 14px; }
-        .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 16px; flex-wrap: wrap; }
-        .footer-links a { color: var(--muted); }
-        .footer-links a:hover { color: var(--accent); }
-        
-        @media (max-width: 640px) {
-            .container { padding: 0 16px; }
-            header { padding: 60px 0 40px; }
+
+        .guarantee {
+            color: var(--text-tertiary);
+            font-size: 13px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        footer {
+            padding: 64px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-tertiary);
+            font-size: 14px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .footer-links a:hover { color: var(--brand-violet); }
+
+        .legal-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+            font-size: 12px;
+        }
+
+        .legal-links a {
+            color: var(--text-quaternary);
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        .legal-links a:hover { color: var(--brand-violet); }
+
+        footer p {
+            color: var(--text-quaternary);
+            font-size: 13px;
+            font-feature-settings: "cv01", "ss03";
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            header { padding: 72px 0 60px; }
+            h1 { font-size: 36px; letter-spacing: -0.704px; }
+            .subtitle { font-size: 16px; }
+            .features, .included, .pricing, .waitlist { padding: 64px 0; }
+            .section-title { font-size: 28px; letter-spacing: -0.528px; }
+            .feature-grid, .included-grid { grid-template-columns: 1fr; }
             .cta-group { flex-direction: column; align-items: center; }
-            .btn { width: 100%; justify-content: center; }
-            .trust { gap: 24px; }
-            .feature-grid, .included-grid, .testimonial-grid, .faq-grid { grid-template-columns: 1fr; }
+            .btn-large { width: 100%; justify-content: center; }
+            .trust { gap: 24px; justify-content: center; }
+            .waitlist-form { flex-direction: column; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; animation: none !important; }
         }
     </style>
 </head>
 <body>
+    <nav>
+        <div class="container">
+            <div class="nav-logo">AI Prompt Mastery Pack</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#included">What's Inside</a>
+                <a href="#buy">Pricing</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-ghost">Log in</button>
+                <button class="btn-brand" onclick="document.getElementById('buy').scrollIntoView()">Buy — €19</button>
+            </div>
+        </div>
+    </nav>
+
     <header>
         <div class="container">
-            <div class="badge">🚀 Launch Week: $19 (Reg. $29)</div>
-            <h1>Stop Guessing.<br>Start <span>Prompting Like a Pro.</span></h1>
-            <p class="subtitle">50+ battle-tested prompts + Notion template + mastery guide. Get consistent, high-quality outputs from ChatGPT, Claude, Gemini & local LLMs — every single time.</p>
+            <div class="badge">Launch Week · €19</div>
+            <h1>Stop guessing.<br>Start prompting like a pro.</h1>
+            <p class="subtitle">50+ battle-tested prompts across 8 categories, a Notion template system, and a 12K-word mastery guide. Works with ChatGPT, Claude, Gemini & local LLMs.</p>
             <div class="cta-group">
-                <a href="#buy" class="btn btn-primary" data-hermes-send="I want to buy the AI Prompt Mastery Pack">Get Instant Access - $19</a>
-                <a href="#demo" class="btn btn-secondary">View Demo Prompts</a>
+                <a href="https://payhip.com/your-store/ai-prompt-mastery-pack" class="btn-large btn-large-brand" target="_blank" rel="noopener">Get Instant Access</a>
+                <a href="#waitlist" class="btn-large btn-large-ghost">Join Waitlist</a>
             </div>
             <div class="trust">
-                <div class="trust-item">✅ Works with all major LLMs</div>
-                <div class="trust-item">📚 Notion template included</div>
-                <div class="trust-item">🎓 Mastery guide (12K words)</div>
-                <div class="trust-item">🔄 Lifetime updates v1.x</div>
+                <span>Works with all major LLMs</span>
+                <span>Notion template included</span>
+                <span>EU VAT handled automatically</span>
+                <span>Lifetime updates v1.x</span>
             </div>
         </div>
     </header>
@@ -266,38 +585,33 @@
             <div class="section-header">
                 <div class="section-label">What You'll Master</div>
                 <h2 class="section-title">Frameworks, Not Just Prompts</h2>
-                <p class="section-desc">Learn the universal prompting principles that work across every model. Stop collecting prompts — start understanding patterns.</p>
+                <p class="section-desc">Universal prompting principles that work across every model. Stop collecting prompts — start understanding patterns.</p>
             </div>
             <div class="feature-grid">
                 <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                    <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg></div>
                     <h3>5 Universal Frameworks</h3>
-                    <p>RTF, CARE, CO-STAR, RISEN, Chain-of-Thought — pick the right tool for any task. Never stare at a blank prompt again.</p>
+                    <p>RTF, CARE, CO-STAR, RISEN, Chain-of-Thought — pick the right tool for any task.</p>
                 </article>
                 <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                    <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
                     <h3>Advanced Techniques</h3>
-                    <p>Few-shot, chaining, meta-prompting, self-consistency, constitutional AI. Level up from basic to expert workflows.</p>
+                    <p>Few-shot, chaining, meta-prompting, self-consistency, constitutional AI.</p>
                 </article>
                 <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+                    <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
                     <h3>Model-Specific Optimization</h3>
-                    <p>Tailored tips for GPT-4, Claude 3.5, Gemini 1.5, and local LLMs. Get the best from each model's strengths.</p>
+                    <p>Tailored tips for GPT-4, Claude 3.5, Gemini 1.5, and local LLMs.</p>
                 </article>
                 <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+                    <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
                     <h3>Notion Library Template</h3>
-                    <p>Pre-built databases, views, templates & automation recipes. Organize, test, and share prompts like a pro.</p>
+                    <p>Databases, views, dashboards, templates & automation recipes.</p>
                 </article>
                 <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                    <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
                     <h3>Troubleshooting Playbook</h3>
-                    <p>Fix hallucinations, verbosity, format errors, ignored instructions — with copy-paste emergency fixes.</p>
-                </article>
-                <article class="feature-card">
-                    <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-                    <h3>Ethics & Best Practices</h3>
-                    <p>Guardrails, attribution, data privacy, responsible AI use. Build prompts you're proud to share.</p>
+                    <p>Fix hallucinations, verbosity, format errors — with copy-paste fixes.</p>
                 </article>
             </div>
         </div>
@@ -314,153 +628,36 @@
                 <article class="included-item">
                     <div class="count">50+</div>
                     <h3>Ready-to-Use Prompts</h3>
-                    <p>8 categories: Content, Business, Coding, Learning, Productivity, Marketing, Creative, Analysis. Each with variables, examples, and use cases.</p>
+                    <p>8 categories: Content, Business, Coding, Learning, Productivity, Marketing, Creative, Analysis.</p>
                 </article>
                 <article class="included-item">
                     <div class="count">1</div>
                     <h3>Notion Template</h3>
-                    <p>Databases, views, dashboards, templates, and automation recipes. Duplicate to your workspace in one click.</p>
+                    <p>Databases, views, dashboards, templates, and automation recipes.</p>
                 </article>
                 <article class="included-item">
                     <div class="count">12K+</div>
                     <h3>Words in Guide</h3>
-                    <p>9 chapters covering frameworks, advanced techniques, model-specific tips, troubleshooting, ethics, and resources.</p>
+                    <p>9 chapters covering frameworks, techniques, model-specific tips, troubleshooting.</p>
                 </article>
             </div>
         </div>
     </section>
 
-    <section class="demo" id="demo">
+    <section class="waitlist" id="waitlist">
         <div class="container">
             <div class="section-header">
-                <div class="section-label">See It In Action</div>
-                <h2 class="section-title">Prompt Samples</h2>
-                <p class="section-desc">Real prompts from the library. Copy, paste, and watch the difference.</p>
+                <div class="section-label">Coming Soon</div>
+                <h2 class="section-title">Get Notified When It Launches</h2>
+                <p class="section-desc">Join the waitlist for early access, launch-week pricing, and a free prompt sample.</p>
             </div>
-            <div class="demo-card">
-                <div class="demo-tabs">
-                    <button class="demo-tab active" onclick="showTab('content')">Content Creation</button>
-                    <button class="demo-tab" onclick="showTab('business')">Business Strategy</button>
-                    <button class="demo-tab" onclick="showTab('coding')">Code Review</button>
-                    <button class="demo-tab" onclick="showTab('framework')">CO-STAR Framework</button>
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="waitlist-form">
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="you@example.com" required>
                 </div>
-                <div id="tab-content" class="demo-content active">
-                    <div id="tab-content-inner">
-                        <pre class="code-block"><span class="comment"># Viral LinkedIn Post Generator</span>
-<span class="keyword">Role:</span> Senior B2B content strategist
-<span class="keyword">Task:</span> Write a viral LinkedIn post about <span class="variable">[TOPIC]</span> using the "Hook → Value → Story → CTA" framework.
-
-<span class="keyword">Structure:</span>
-1. HOOK: One punchy line (< 20 words) that stops the scroll
-2. VALUE: 3-5 bullet points with specific insights/numbers
-3. STORY: Personal anecdote (3-4 sentences) showing the lesson
-4. CTA: Question to drive comments + "Follow for more <span class="variable">[TOPIC]</span>"
-
-<span class="keyword">Constraints:</span>
-- Max 1,300 characters (LinkedIn "see more" threshold)
-- 3-5 relevant hashtags
-- Line breaks every 1-2 sentences
-- No emojis in first 3 lines
-
-<span class="keyword">Variables:</span> {{topic}}, {{audience}}, {{personal_story}}</pre>
-                    </div>
-                </div>
-                <div id="tab-business" class="demo-content">
-                    <pre class="code-block"><span class="comment"># Business Model Canvas Generator</span>
-<span class="keyword">Role:</span> Startup strategist & venture advisor
-<span class="keyword">Task:</span> Generate a complete Business Model Canvas for a <span class="variable">[INDUSTRY]</span> startup solving <span class="variable">[PROBLEM]</span> for <span class="variable">[TARGET CUSTOMER]</span>.
-
-<span class="keyword">Output all 9 building blocks:</span>
-1. Customer Segments (primary + secondary + personas)
-2. Value Propositions (3 core + differentiators)
-3. Channels (acquisition + delivery + retention)
-4. Customer Relationships (personal/automated/community)
-5. Revenue Streams (pricing models + projections)
-6. Key Resources (physical/IP/human/financial)
-7. Key Activities (production/marketing/support)
-8. Key Partnerships (strategic/supplier/channel)
-9. Cost Structure (fixed/variable + unit economics)
-
-<span class="keyword">Include:</span> TAM/SAM/SOM estimates, competitive moats, risk factors</pre>
-                </div>
-                <div id="tab-coding" class="demo-content">
-                    <pre class="code-block"><span class="comment"># Comprehensive Code Review Checklist</span>
-<span class="keyword">Role:</span> Senior staff engineer
-<span class="keyword">Task:</span> Generate a code review checklist for a <span class="variable">[LANGUAGE/FRAMEWORK]</span> project focusing on <span class="variable">[SECURITY/PERFORMANCE/MAINTAINABILITY]</span>.
-
-<span class="keyword">Categories:</span>
-1. Correctness (logic, edge cases, error handling)
-2. Security (input validation, auth, secrets, OWASP Top 10)
-3. Performance (N+1 queries, caching, bundle size, algorithms)
-4. Maintainability (naming, DRY, SOLID, documentation)
-5. Testing (coverage, edge cases, test quality)
-6. DX (types, linting, build, deploy, observability)
-
-<span class="keyword">Output:</span> Markdown checklist with ✅/❌/N/A + severity (blocker/major/minor/nit)</pre>
-                </div>
-                <div id="tab-framework" class="demo-content">
-                    <pre class="code-block"><span class="comment"># CO-STAR Framework Template</span>
-<span class="keyword">Context:</span> <span class="variable">[BACKGROUND SITUATION]</span>
-<span class="keyword">Objective:</span> <span class="variable">[CLEAR GOAL]</span>
-<span class="keyword">Style:</span> <span class="variable">[WRITING STYLE: direct/storytelling/academic]</span>
-<span class="keyword">Tone:</span> <span class="variable">[professional/conversational/empathetic/authoritative]</span>
-<span class="keyword">Audience:</span> <span class="variable">[WHO WILL READ THIS]</span>
-<span class="keyword">Response:</span> <span class="variable">[FORMAT: json/markdown/email/bullet points]</span>
-
-<span class="comment">Example:</span>
-<span class="keyword">Context:</span> Launching AI prompt pack for creators
-<span class="keyword">Objective:</span> Get 100 sales in week 1
-<span class="keyword">Style:</span> Direct, benefit-focused
-<span class="keyword">Tone:</span> Professional but energetic
-<span class="keyword">Audience:</span> Content creators, solopreneurs, marketers
-<span class="keyword">Response:</span> 5-email launch sequence with subject lines</pre>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Social Proof</div>
-                <h2 class="section-title">Trusted by Creators & Builders</h2>
-                <p class="section-desc">Early access feedback from our beta testers.</p>
-            </div>
-            <div class="testimonial-grid">
-                <article class="testimonial">
-                    <div class="testimonial-header">
-                        <div class="avatar">SC</div>
-                        <div>
-                            <div class="testimonial-name">Sarah Chen</div>
-                            <div class="testimonial-role">Content Strategist @ TechStartup</div>
-                        </div>
-                    </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"The CO-STAR framework alone changed how I prompt. My content output quality jumped 3x in the first week. The Notion template saved me hours of setup."</p>
-                </article>
-                <article class="testimonial">
-                    <div class="testimonial-header">
-                        <div class="avatar">MR</div>
-                        <div>
-                            <div class="testimonial-name">Marcus Rivera</div>
-                            <div class="testimonial-role">Full-Stack Developer</div>
-                        </div>
-                    </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"The code review checklist caught 3 security issues in our last PR that we'd have missed. Worth 10x the price just for that template."</p>
-                </article>
-                <article class="testimonial">
-                    <div class="testimonial-header">
-                        <div class="avatar">JK</div>
-                        <div>
-                            <div class="testimonial-name">Jessica Kim</div>
-                            <div class="testimonial-role">Founder, Marketing Agency</div>
-                        </div>
-                    </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">"Finally, a prompt library that teaches you HOW to think, not just what to copy. The mastery guide is now required reading for my team."</p>
-                </article>
-            </div>
+                <button type="submit" class="btn-large btn-large-brand" style="width: auto;">Join Waitlist</button>
+                <p class="form-note">No spam. Unsubscribe anytime. Launch week: €19 → €9 for waitlist members.</p>
+            </form>
         </div>
     </section>
 
@@ -473,8 +670,8 @@
             </div>
             <article class="price-card">
                 <div class="price-label">Launch Week Special</div>
-                <div class="price-amount">$19</div>
-                <div class="price-period">Regular $29 · One-time payment</div>
+                <div class="price-amount">€19</div>
+                <div class="price-period">Regular €29 · One-time payment</div>
                 <ul class="price-features">
                     <li><span class="check">✓</span> 50+ prompts across 8 categories</li>
                     <li><span class="check">✓</span> Notion template (databases + views + automations)</li>
@@ -483,52 +680,9 @@
                     <li><span class="check">✓</span> Lifetime updates for v1.x</li>
                     <li><span class="check">✓</span> 30-day money-back guarantee</li>
                 </ul>
-                <a href="https://lemonsqueezy.com/checkout/buy/your-product-id" class="btn btn-primary" style="width: 100%; justify-content: center;" target="_blank">Buy Now - $19</a>
-                <p class="guarantee">🔒 Secure checkout via LemonSqueezy · Instant download · VAT handled automatically</p>
+                <a href="https://payhip.com/your-store/ai-prompt-mastery-pack" class="btn-large btn-large-brand" style="width: 100%;" target="_blank" rel="noopener">Buy Now — €19</a>
+                <p class="guarantee">Secure checkout via Payhip · Instant download · EU VAT handled automatically</p>
             </article>
-        </div>
-    </section>
-
-    <section class="faq" id="faq">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Questions?</div>
-                <h2 class="section-title">Frequently Asked</h2>
-            </div>
-            <div class="faq-grid">
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">Which AI models does this work with?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">All major LLMs: ChatGPT (GPT-3.5/4/4o), Claude (3/3.5 Haiku/Sonnet/Opus), Gemini (1.5 Pro/Flash), Llama 3, Mistral, and local models via Ollama/LM Studio. The guide includes model-specific optimization tips.</div>
-                </article>
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">Do I need Notion to use this?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">No! The prompts work standalone in any AI chat interface. The Notion template is a bonus for organizing your library. You can also use the prompts directly from the Markdown files.</div>
-                </article>
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">Is this a subscription?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">Absolutely not. One-time payment, lifetime access. Free updates for all v1.x versions. No recurring charges ever.</div>
-                </article>
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">What if I'm not technical?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">Perfect! The guide starts with basics (RTF framework) and progresses to advanced. No coding required. The prompts are copy-paste ready — just fill in your variables.</div>
-                </article>
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">Can I share this with my team?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">Personal license covers you + up to 5 team members internally. For larger teams or resale, contact us for a team license. Attribution appreciated but not required.</div>
-                </article>
-                <article class="faq-item">
-                    <button class="faq-question" onclick="toggleFaq(this)">What's the refund policy?<svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
-                    <div class="faq-answer">30-day money-back guarantee. If you don't get value, email us for a full refund — no questions asked. We only want happy customers.</div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="footer-cta">
-        <div class="container">
-            <h2>Ready to Master Prompting?</h2>
-            <p>Join 500+ creators getting consistent, high-quality AI outputs.</p>
-            <a href="https://lemonsqueezy.com/checkout/buy/your-product-id" class="btn btn-primary" target="_blank">Get the AI Prompt Mastery Pack - $19</a>
         </div>
     </section>
 
@@ -536,26 +690,18 @@
         <div class="container">
             <div class="footer-links">
                 <a href="#features">Features</a>
-                <a href="#included">What's Included</a>
-                <a href="#demo">Demo</a>
-                <a href="#testimonials">Reviews</a>
-                <a href="#faq">FAQ</a>
+                <a href="#included">What's Inside</a>
+                <a href="#waitlist">Waitlist</a>
+                <a href="#buy">Pricing</a>
+            </div>
+            <div class="legal-links">
+                <a href="legal/privacy.md">Privacy Policy</a>
+                <a href="legal/terms.md">Terms of Service</a>
+                <a href="legal/refund.md">Refund Policy</a>
+                <a href="LICENSE.md">License</a>
             </div>
             <p>© 2024 AI Prompt Mastery Pack. Built with 🧠 for creators everywhere.</p>
         </div>
     </footer>
-
-    <script>
-        function showTab(tabId) {
-            document.querySelectorAll('.demo-tab').forEach(t => t.classList.remove('active'));
-            document.querySelectorAll('.demo-content').forEach(c => c.classList.remove('active'));
-            event.target.classList.add('active');
-            document.getElementById('tab-' + tabId).classList.add('active');
-        }
-        function toggleFaq(btn) {
-            const item = btn.closest('.faq-item');
-            item.classList.toggle('open');
-        }
-    </script>
 </body>
 </html>
