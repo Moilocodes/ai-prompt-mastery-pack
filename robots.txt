@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /legal/
+Disallow: /assets/
+
+Sitemap: https://moilocodes.github.io/ai-prompt-mastery-pack/sitemap.xml
